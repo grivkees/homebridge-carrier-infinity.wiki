@@ -15,3 +15,7 @@ Homebridge needs to be installed and run on a computer that will always be kept 
 The easiest way to get started with Homebridge on a Raspberry Pi is with the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started).
 
 However, there are also other ways you can install Homebridge, which are outlined on the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki).
+
+# Using Plugins
+
+Getting Homebridge installed and running is the hardest part. Once you have Homebridge installed, you will be able to search for and install this plugin via the Homebridge UI. For instructions, see the [Homebridge UI page](https://github.com/oznu/homebridge-config-ui-x#usage).
