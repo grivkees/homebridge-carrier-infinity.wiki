@@ -7,3 +7,11 @@ Homebridge adds HomeKit support to different kinds and brands of things using �
 For example, this project “homebridge-carrier-infinity” is a plugin that adds support for Carrier Infinity, Bryant Evolution, and related HVAC systems. 
 
 # Getting Started
+
+Before you can use this, or any, Homebridge plugin, you need to install Homebridge.
+
+Homebridge needs to be installed and run on a computer that will always be kept on. Many people choose to use a Raspberry Pi (a popular tiny computer) for this.
+
+The easiest way to get started with Homebridge on a Raspberry Pi is with the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started).
+
+However, there are also other ways you can install Homebridge, which are outlined on the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki).
