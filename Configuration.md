@@ -5,9 +5,9 @@ Enter the credentials for your Infinity Touch / Evolution Connex / Ion Comfort a
 
 ## Don't have an account?
 If you have not already done so, you need to create an account and link it to your thermostat. You can create an account at these links:
-* <a href='https://www.myinfinitytouch.carrier.com/Account/Register'>Carrier Infinity</a>
-* <a href='https://www.myevolutionconnex.bryant.com/Account/Register'>Bryant Evolution</a>
-* <a href='https://www.ioncomfort.com/Account/Register'>ICP Brands Ion</a> (Airquest/Arcoaire/Comfortmaker/Day&Night/Heil/Keeprite/Tempstar)
+* [Carrier Infinity](https://www.myinfinitytouch.carrier.com/Account/Register)</a>
+* [Bryant Evolution](https://www.myevolutionconnex.bryant.com/Account/Register)</a>
+* [ICP Brands Ion](https://www.ioncomfort.com/Account/Register) (including Airquest, Arcoaire, Comfortmaker, Day&Night, Heil, Keeprite, Tempstar)
 
 # Thermostats
 
