@@ -1,0 +1,36 @@
+# Account Login
+
+## Credentials
+Enter the credentials for your Infinity Touch / Evolution Connex / Ion Comfort account that is linked to your thermostat as `username` and `password`.
+
+## Don't have an account?
+If you have not already done so, you need to create an account and link it to your thermostat. You can create an account at these links:
+* <a href='https://www.myinfinitytouch.carrier.com/Account/Register'>Carrier Infinity</a>
+* <a href='https://www.myevolutionconnex.bryant.com/Account/Register'>Bryant Evolution</a>
+* <a href='https://www.ioncomfort.com/Account/Register'>ICP Brands Ion</a> (Airquest/Arcoaire/Comfortmaker/Day&Night/Heil/Keeprite/Tempstar)
+
+# Thermostats
+
+## Fan Control
+
+Enabling the `showFanControl` option will show a HomeKit fan accessory that can be used to control the fan mode of your system.
+
+* Turning on the fan accessory puts the fan in 'Manual' mode with the selected speed (Low/Med/High).
+* Turning off the fan accessory puts the fan in 'Auto' mode (when heat/cool/auto is active) or 'Off' mode (when system is off).
+* Fan control changes made via HomeKit interact with the activity schedules of your thermostat based on the `holdBehavior` setting.
+
+
+## Hold Behavior
+
+Control how changes made via HomeKit interact with the activity schedules of your thermostat.
+
+* `activity`: Changes made via HomeKit will persist until the beginning of the next scheduled activity. Then scheduled activities will resume.
+* `until_x`: Changes made via HomeKit will persist until the time `HH:MM`. Then scheduled activities will resume. (Set time via `holdArgument` setting.)
+* `for_x`: Changes made via HomeKit will persist for `HH:MM` from now. Then scheduled activities will resume. (Set time via `holdArgument` setting.)
+* `forever`: Changes made via HomeKit will persist indefinitely. Scheduled activities will not resume until you remove the manual hold via the thermostat.
+
+# Sensors
+
+## Outdoor Air Temperature
+
+Enabling the `showOutdoorTemperatureSensor` option will show a HomeKit sensor accessory that reports the outdoor air temperature seen by your system.
