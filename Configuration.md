@@ -1,8 +1,9 @@
 # How To
 
 ## Method 1: Settings UI
-1. Open the graphical settings editor
-2. Follow the instructions show.
+1. Open the graphical settings editor: <p><img width="400" alt="screenshot showing plugin settings button" src="https://user-images.githubusercontent.com/1137465/124069188-c0d9eb80-da09-11eb-9046-a8330f229f5d.png"></p>
+
+2. Follow the instructions show on the settings page: <p><img width="400" alt="screenshot showing example graphical settings editor" src="https://user-images.githubusercontent.com/1137465/124069348-08607780-da0a-11eb-88a2-c787cbea8fc6.png"></p>
 
 ## Method 2: Edit config.json
 
