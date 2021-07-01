@@ -11,7 +11,7 @@ If you have not already done so, you need to create an account and link it to yo
 
 # Thermostats
 
-## Fan Control
+## Controls
 
 Enabling the `showFanControl` option will show a HomeKit fan accessory that can be used to control the fan mode of your system.
 
