@@ -1,17 +1,40 @@
-# Account Login
+# How To
 
-## Credentials
-Enter the credentials for your Infinity Touch / Evolution Connex / Ion Comfort account that is linked to your thermostat as `username` and `password`.
+## Method 1: Settings UI
+1. Open the graphical settings editor
+2. Follow the instructions show.
 
-## Don't have an account?
+## Method 2: Edit config.json
+
+```
+{
+  "platforms": [
+    {
+      "platform": "CarrierInfinity",
+      "username": "USERNAME",
+      "password": "PASSWORD,
+      "holdBehavior": "activity",
+      "holdArgument": "HH:MM",
+      "showFanControl": True,
+      "showOutdoorTemperatureSensor": False
+    }
+  ]
+}
+```
+
+# Options
+## Account Login
+
 If you have not already done so, you need to create an account and link it to your thermostat. You can create an account at these links:
 * [Carrier Infinity](https://www.myinfinitytouch.carrier.com/Account/Register)</a>
 * [Bryant Evolution](https://www.myevolutionconnex.bryant.com/Account/Register)</a>
 * [ICP Brands Ion](https://www.ioncomfort.com/Account/Register) (including Airquest, Arcoaire, Comfortmaker, Day&Night, Heil, Keeprite, Tempstar)
 
-# Thermostats
+Then enter the credentials for your Infinity Touch / Evolution Connex / Ion Comfort account that is linked to your thermostat as `username` and `password`.
 
-## Controls
+## Thermostats
+
+### Controls
 
 Enabling the `showFanControl` option will show a HomeKit fan accessory that can be used to control the fan mode of your system.
 
@@ -20,7 +43,7 @@ Enabling the `showFanControl` option will show a HomeKit fan accessory that can 
 * Fan control changes made via HomeKit interact with the activity schedules of your thermostat based on the `holdBehavior` setting.
 
 
-## Hold Behavior
+### Hold Behavior
 
 Control how changes made via HomeKit interact with the activity schedules of your thermostat.
 
@@ -29,8 +52,8 @@ Control how changes made via HomeKit interact with the activity schedules of you
 * `for_x`: Changes made via HomeKit will persist for `HH:MM` from now. Then scheduled activities will resume. (Set time via `holdArgument` setting.)
 * `forever`: Changes made via HomeKit will persist indefinitely. Scheduled activities will not resume until you remove the manual hold via the thermostat.
 
-# Sensors
+## Sensors
 
-## Outdoor Air Temperature
+### Outdoor Air Temperature
 
 Enabling the `showOutdoorTemperatureSensor` option will show a HomeKit sensor accessory that reports the outdoor air temperature seen by your system.
