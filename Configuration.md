@@ -35,13 +35,18 @@ Then enter the credentials for your Infinity Touch / Evolution Connex / Ion Comf
 
 ## Thermostats
 
-### Controls
+### Fan Control
 
 Enabling the `showFanControl` option will show a HomeKit fan accessory that can be used to control the fan speed override of your system.
 
-* Turning on the fan accessory sets the system fan to be 'Always On'. You can choose between 3 fan speed levels (Low/Med/High).
-* Turning off the fan accessory sets the system fan to 'Auto'.
-* Like with making temperature changes, using the fan override will place your system in a manual hold. Use `holdBehavior` to set how manual holds interact with activity schedules.
+Fan is controlled using a slider with the following steps:
+
+ 0. Auto (0%)
+ 1. Always On Low (33%)
+ 2. Always On Medium (66%)
+ 3. Always On High (100%)
+
+Like with making temperature changes, using the fan override will place your system in a manual hold. Use `holdBehavior` to set how manual holds interact with activity schedules.
 
 ### Hold Behavior
 
