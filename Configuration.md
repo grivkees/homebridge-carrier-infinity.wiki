@@ -17,7 +17,9 @@
       "holdBehavior": "activity",
       "holdArgument": "HH:MM",
       "showFanControl": True,
-      "showOutdoorTemperatureSensor": False
+      "showOutdoorTemperatureSensor": False,
+      "showIndoorHumiditySensors": False,
+      "showZoneComfortActivityControls": False,
     }
   ]
 }
@@ -57,8 +59,15 @@ Control how changes made via HomeKit interact with the activity schedules of you
 * `for_x`: Changes made via HomeKit will persist for `HH:MM` from now. Then scheduled activities will resume. (Set time via `holdArgument` setting.)
 * `forever`: Changes made via HomeKit will persist indefinitely. Scheduled activities will not resume until you remove the manual hold via the thermostat.
 
+## Activity Controls
+
+Enabling the `showZoneComfortActivityControls` option will show Touch-n-Go controls for comfort activities and manual holds for your thermostats. These controls will appear in HomeKit as an accessory with multiple toggle switches.
+
 ## Sensors
 
 ### Outdoor Air Temperature
 
 Enabling the `showOutdoorTemperatureSensor` option will show a HomeKit sensor accessory that reports the outdoor air temperature seen by your system.
+
+### Environment Sensors
+Enabling the `showIndoorHumiditySensors` option will show a discrete HomeKit accessory for the thermostat's humidity sensor (as opposed to only being shown as part of the thermostat accessory in HomeKit).
