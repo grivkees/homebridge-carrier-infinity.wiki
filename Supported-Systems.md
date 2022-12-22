@@ -6,7 +6,16 @@ This is a standalone plugin for Homebridge that talks directly to the Infinity/E
 ### Example Thermostats
 Thermostats for the supported systems will look like one of the examples below:
 
-![carrier infinity control black](https://s3.amazonaws.com/s3.supplyhouse.com/images/products/zoom/systxccitc01-b-5.jpeg)
+#### Series A ####
+![evolution control series a white](https://s3.amazonaws.com/s3.supplyhouse.com/images/products/zoom/systxbbecw01-a-1.jpg)
+
+#### Series B ####
+![infinity control series b black](https://images.carriercms.com/image/upload/v1571234402/carrier/residential-hvac/products/thermostats/carrier-infinity-system-control-wi-fi-thermostat.png)
+![infinity control series b white](https://images.carriercms.com/image/upload/v1601354159/carrier/residential-hvac/products/thermostats/carrier-infinity-control-white-front.png)
+
+#### Series C ####
+![evolution control series c black](https://images.carriercms.com/image/upload/h_350,c_lfill,dpr_1.5,q_auto,f_auto/v1641581362/bryant/products/thermostats/evolution-connex-system-control-SYSTXBBECC01-C.png)
+
+#### Ion ####
+
 ![Ion System control](https://images.carriercms.com/image/upload/h_500,c_lfill/v1584248873/icp/tempstar/products/thermostats/ion-system-sontrol-thermostat-SYST0101CW.png)
-![carrier infinity control white](https://s3.amazonaws.com/s3.supplyhouse.com/images/products/zoom/systxccwic01-b-1.jpg)
-![bryant evolution connex control white](https://s3.amazonaws.com/s3.supplyhouse.com/images/products/zoom/systxbbecw01-a-1.jpg)
